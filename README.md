@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/vasu292005-dotcom/leetcode/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/vasu292005-dotcom/leetcode/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/vasu292005-dotcom/leetcode/tree/master/0096-unique-binary-search-trees) |
+| [0319-bulb-switcher](https://github.com/vasu292005-dotcom/leetcode/tree/master/0319-bulb-switcher) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vasu292005-dotcom/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2409-count-days-spent-together](https://github.com/vasu292005-dotcom/leetcode/tree/master/2409-count-days-spent-together) |
 | [3525-find-x-value-of-array-ii](https://github.com/vasu292005-dotcom/leetcode/tree/master/3525-find-x-value-of-array-ii) |
@@ -550,4 +551,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/vasu292005-dotcom/leetcode/tree/master/1267-count-servers-that-communicate) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/vasu292005-dotcom/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
