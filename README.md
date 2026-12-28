@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/vasu292005-dotcom/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vasu292005-dotcom/leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/vasu292005-dotcom/leetcode/tree/master/3886-sum-of-sortable-integers) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/vasu292005-dotcom/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |
@@ -514,6 +515,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/vasu292005-dotcom/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/vasu292005-dotcom/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bracket Sequences
 |  |
 | ------- |
